@@ -10,25 +10,26 @@
 - For each visualization (good and bad):  
     - Explain (with reference to material covered up to date, along with readings and other scholarly sources, as needed) why you classified that visualization the way you did.
       ```
-      Your answer...
 
+Bad visualization - F1 Chart - https://public.tableau.com/app/profile/vivien.lee88/viz/Formula1ConstructorsRadialBumpChart/Dashboard1
+Good visualization - Dyslexia - https://public.tableau.com/app/profile/jennifer.cook/viz/Dyslexiaabattlewithwordsandself-worth/DyslexiaWordsandSelfWorth 
 
+Classification (why it's bad):
+I'd classify this one as a bad data visualization. It looks really cool, the dark background and bright colours make it eye-catching. In the intro lecture we covered three qualities of data visualization: aesthetic (is it nice to look at), substantive (does it show the data honestly and accurately), and perceptual (can you understand the message). This chart is high on aesthetic but falls apart on the other two. The main problem is you can't actually read it. It's a radial bump chart, which is a rare chart type, and the course notes that rare types make people work harder just to figure out how to read it (extraneous cognitive load). The years run in a circle around the outside instead of a straight line, so they're hard to read and hard to compare season to season. When I tried to follow one team across the years, I kept losing the line because they all tangle together in the middle. The colours don't help. There are about 16 teams in the legend and a lot of them look the same. The reds blend together, so do the greens, and there's a black line on a black background that basically disappears. So you can't tell teams apart, which is also an accessibility problem. The biggest issue for me is there's no scale. The description says the chart tracks ranking and total championship points, but there's nothing to measure against, so you can't read an actual points value off it. That fails the substantive quality, it isn't honestly showing the data if you can't interpret it. At the bottom of the chart it does cite its source (statsf1.com) but the info should be on the chart to begin with. 
 
-
-
-
+Classification (why it's good):
+I'd classify this one as a good data visualization. It's an infographic about dyslexia, and it works because it tells a clear story and personal narratives. The best part is the simulation in the top corner. It scrambles the text so you experience what reading feels like for someone with dyslexia. A normal chart can't do that. It builds empathy, which fits the course's focus on accessible and equitable design. It also uses circles to show how many people are affected, with only 1 in 20 identified. Seeing the dots makes the proportion easy to grasp at a glance, way easier than just reading a number. That's lower cognitive load. On top of that, it gives famous examples like Agatha Christie and Edison, plus a quote, which fights the stigma and tells a story. It's not neutral, it's clearly advocating, but the course says that's fine. A visualization can be persuasive and still be factual. 
 
       ```
     - How could this data visualization have been improved?  
       ```
-      Your answer...
+Improvements (for the bad one):
+The first fix would be to drop the circle and lay it out horizontally on a straight axis with a real scale. The course points out that position along a straight line is easier to read accurately than position around a circle. A normal left-to-right bump or line chart would let you follow each team across the seasons and actually read their points, which is the whole thing the chart claims to do. The second fix is the colours. Use a colours where every team is clearly different, with enough contrast that nothing disappears (no black line on a black background). Labelling the lines directly instead of leaning on a 16-team colour legend would also make it much easier to tell which F1 team is which. 
 
 
-
-
-
-
-      
+Improvements (for the good one):
+One thing I'd change is that it's a bit busy. There's a lot going on, so cutting back some of the decoration would let the actual data stand out more and lower the effort it takes to read. The other thing is the statistics. Some of the strong claims, like the percentage of people in jail or the dropout rate, don't show a source. Every stat should be cited so people can trust it. The course calls this provenance rhetoric, it signals the visualization is trustworthy and makes it more convincing.
+    
       ```
 - Word count should not exceed (as a maximum) 500 words for each visualization (i.e. 
 300 words for your good example and 500 for your bad example)
